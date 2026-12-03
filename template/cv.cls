@@ -114,7 +114,7 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 \setlength{\tabcolsep}{0pt}
-\linespread{1.12}
+\linespread{\cvspacinglinespread}
 \hyphenpenalty=10000
 \exhyphenpenalty=10000
 \emergencystretch=2em

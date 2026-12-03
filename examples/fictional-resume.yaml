@@ -5,7 +5,7 @@ document:
   fictional: true
   target_pages: 1
   layout:
-    preset: normal
+    preset: compact
 
 workflow:
   status: render_ready

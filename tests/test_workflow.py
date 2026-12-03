@@ -45,6 +45,7 @@ def test_render_ready_rejects_unconfirmed_claims() -> None:
 
 def test_latex_rendering_escapes_special_characters() -> None:
     data = copy.deepcopy(load_yaml(EXAMPLE))
+    data["document"]["layout"] = {"preset": "normal"}
     data["basics"]["name"]["en"] = "Avery & Lin"
     data["sections"]["experience"][0]["organization"]["en"] = "R&D_Studio"
     rendered = render_latex(data, "en", REPO_ROOT / "template")
